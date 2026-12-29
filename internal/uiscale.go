@@ -6,10 +6,10 @@ import (
 )
 
 var uiScale float32 = 1
-var textSize256 int64 = 256
-var textSize64 int64 = 64
-var textSize40 int64 = 40
-var textSize24 int64 = 24
+var textSize256 raygui.PropertyValue = 256
+var textSize64 raygui.PropertyValue = 64
+var textSize40 raygui.PropertyValue = 40
+var textSize24 raygui.PropertyValue = 24
 
 func updateUIScale() {
 	scaleType := options.UIScale
